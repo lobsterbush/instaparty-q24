@@ -1,0 +1,63 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Party switching in voters' words</title>
+<meta name="robots" content="noindex, nofollow">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Source+Serif+4:opsz,wght@8..60,400;8..60,600&display=swap">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header class="top">
+  <div class="wrap">
+    <div class="eyebrow">InstaParty &middot; open-ended responses</div>
+    <h1>Party switching in voters' words</h1>
+    <div id="standfirst"></div>
+    <div class="topmeta">
+      <span>Great Britain &middot; Italy &middot; Poland &middot; Romania</span>
+      <span>YouGov, fielded July 2026</span>
+      <span>Coded November 2026</span>
+    </div>
+  </div>
+</header>
+
+<section class="gate" id="gate">
+  <div class="wrap">
+    <div class="gate-card">
+      <h2>This page is locked</h2>
+      <p>These are unpublished findings. Everything on the page — the figures and the
+        text — is encrypted, and decrypts in your browser once you enter the passphrase.</p>
+      <form id="gate-form" autocomplete="on">
+        <label for="pw">Passphrase</label>
+        <div class="gate-row">
+          <input type="password" id="pw" name="password" autocomplete="current-password"
+                 autocapitalize="off" autocorrect="off" spellcheck="false" required
+                 placeholder="XXXX-XXXX-XXXX-XXXX">
+          <button type="submit" id="gate-go">Unlock</button>
+        </div>
+        <p class="gate-msg" id="gate-msg" role="status" aria-live="polite"></p>
+      </form>
+      <p class="gate-fine">Ask Charles for the passphrase. Deriving the key takes a
+        moment on purpose, which is what makes guessing expensive.</p>
+    </div>
+  </div>
+</section>
+
+<main id="content" hidden>
+  <div class="wrap" id="content-wrap"></div>
+</main>
+
+<footer>
+  <div class="wrap">
+    InstaParty &middot; open-ended item q24 &middot; figures regenerate from <code>analysis/text/08_dashboard_data.R</code>
+  </div>
+</footer>
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/d3/7.9.0/d3.min.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
